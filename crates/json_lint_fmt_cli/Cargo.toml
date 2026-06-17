@@ -1,0 +1,7 @@
+[package]
+name = "json_lint_fmt_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+json_lint_fmt_core = { path = "../json_lint_fmt_core" }
